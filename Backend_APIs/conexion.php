@@ -1,0 +1,14 @@
+<?php
+$servidor = "localhost";
+$usuario = "root";
+$password = "";
+$base_datos = "bd_senati_app";
+
+$conexion = new mysqli($servidor, $usuario, $password, $base_datos);
+
+if ($conexion->connect_error) {
+    die("Conexión fallida: " . $conexion->connect_error);
+}
+
+$conexion->set_charset("utf8");
+?>
